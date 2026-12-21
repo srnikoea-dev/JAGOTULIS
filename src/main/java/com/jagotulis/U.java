@@ -23,7 +23,7 @@ class U {
   }
   static final int BLUE=0xFF0A5BD3, INK=0xFF14213D, BG=0xFFF3F6FC;
   static int dp(Context c,int v){ return (int)(v*c.getResources().getDisplayMetrics().density); }
-  static Typeface font(Context c,int w){ return new Typeface.Builder(c.getResources(),R.font.jakarta).setFontVariationSettings("'wght' "+w).build(); }
+   static Typeface font(Context c,int w){ return new Typeface.Builder(c.getAssets(),"jakarta.ttf").setFontVariationSettings("'wght' "+w).build(); }
   static GradientDrawable shape(Context c,int r,int... col){ GradientDrawable g=new GradientDrawable(); if(col.length>1){ g.setOrientation(GradientDrawable.Orientation.TL_BR); g.setColors(col); } else g.setColor(col[0]); g.setCornerRadius(dp(c,r)); return g; }
   static void add(LinearLayout l,View v){ LinearLayout.LayoutParams p=new LinearLayout.LayoutParams(-1,-2); p.setMargins(0,dp(l.getContext(),6),0,dp(l.getContext(),6)); l.addView(v,p); }
   static LinearLayout col(Activity a){
