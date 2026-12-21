@@ -1,7 +1,0 @@
-plugins { id 'com.android.application' version '8.5.2' }
-android {
-  namespace 'com.jagotulis'
-  compileSdk 34
-  sourceSets { main { assets.srcDirs += 'src/main/res/font' } }
-  defaultConfig { applicationId 'com.jagotulis'; minSdk 26; targetSdk 34; versionCode 3; versionName '1.2' }
-}
