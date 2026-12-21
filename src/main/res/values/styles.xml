@@ -1,0 +1,1 @@
+<resources><style name="T" parent="android:Theme.Material.Light.NoActionBar"><item name="android:windowBackground">@drawable/splash</item><item name="android:colorAccent">#0A6CE0</item><item name="android:fontFamily">@font/jakarta</item></style></resources>
